@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Building This Website — Henri Divin TUYISHIME UWACU</title>
+<meta content="Documentation of building this website: handwritten HTML/CSS, file organisation, first page, publishing, improvements and group review." name="description"/>
+<meta content="#000000" name="theme-color"/>
+<link href="../css/style.css" rel="stylesheet"/>
+<script defer="" src="../js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Henri Divin TUYISHIME UWACU — Home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">HD</span>
+<span>Henri Divin</span>
+</a>
+<nav aria-label="Main navigation" class="nav" id="site-nav">
+<ul class="nav-list">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../assignments/week01-git.html">Git &amp; GitHub</a></li>
+<li><a href="../assignments/week01-editor.html">Code Editor</a></li>
+<li><a aria-current="page" href="../assignments/week02-website.html" title="Building This Website">This Website</a></li>
+<li><a href="../public-speaking.html">Public Speaking</a></li>
+</ul>
+</nav>
+<div class="header-cta">
+<a class="btn btn-small" href="https://github.com/uwacu01" rel="noopener" target="_blank">GitHub ↗</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" type="button"><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-hero">
+<div class="container">
+<span class="eyebrow">Documentation · Week 02</span>
+<h1>Building This Website</h1>
+<p class="lead">Planning, structuring and reviewing an AI-assisted static website built with HTML, CSS and JavaScript.</p>
+</div>
+</section>
+<div class="container doc-layout">
+<aside aria-label="On this page" class="toc">
+<h2>On this page</h2>
+<ul>
+<li><a href="#assignment">The assignment</a></li>
+<li><a href="#what-i-did">Setup workflow</a></li>
+<li><a href="#group-review">Group review feedback and changes</a></li>
+<li><a href="#problems">Problems and how I solved them</a></li>
+<li><a href="#learned">What I learned</a></li>
+<li><a href="#references">Files and references</a></li>
+</ul>
+</aside>
+<div>
+<section class="block" id="assignment"><h2>The assignment</h2><p>Build a personal portfolio using a simple HTML and CSS site structure, connect all required pages through one menu, publish it with GitHub Pages and document how the site was organised, built and improved.</p><p>The brief asks the site to be a personal portfolio and a record of learning. The portfolio therefore presents personal identity first, with dedicated pages explaining Git and GitHub, the code editor, website development and public-speaking practice.</p></section>
+<section class="block" id="what-i-did"><h2>Development process</h2><ol class="steps">
+<li class="step"><h3>Define the purpose and visual reference</h3><p>The site was planned as one personal portfolio with six connected pages, not as a separate portfolio and documentation website. The chosen reference was a premium dark landing page: black and charcoal surfaces, large white type, structured cards, subtle borders and clear section rhythm. Its visual style was adapted to personal content rather than copying its SEO product, pricing or marketing sections.</p><figure class="shot"><div class="shot-frame"><div class="shot-bar"><i></i><i></i><i></i><span>Design direction</span></div><img alt="Information architecture diagram for the six-page personal portfolio" height="650" loading="lazy" src="../images/website-structure.svg" width="1200"/></div><figcaption><strong>Information architecture.</strong> Diagram showing the six connected pages; it is not a screenshot of a wireframe.</figcaption></figure></li>
+<li class="step"><h3>Plan the six-page structure</h3><p>The required pages are Home, About, Git &amp; GitHub, Code Editor, Building This Website and Public Speaking. A shared header and footer keep navigation consistent. Assignment pages live in the <code>assignments/</code> folder, while the shared stylesheet, JavaScript and images stay in their own folders.</p><pre><code>index.html
+about.html
+public-speaking.html
+assignments/
+  week01-git.html
+  week01-editor.html
+  week02-website.html
+css/style.css
+js/main.js
+images/</code></pre></li>
+<li class="step"><h3>Generate and review the first implementation</h3><p>The first implementation was developed with AI assistance. Arena was used to explore website-code generation, while the design direction and detailed instructions were refined through review. The first result was not accepted automatically: its content and creative choices were checked against the brief, and the instructions were tightened to keep the six-page architecture and the chosen visual reference under control.</p><p>This is an AI-assisted implementation, not a claim that every line was typed manually. The source remains plain HTML, CSS and JavaScript so it can be opened, inspected and edited in a beginner-friendly editor.</p></li>
+<li class="step"><h3>Organise the files and shared styles</h3><p>HTML provides the page structure and content. CSS controls colours, type, spacing, responsive grids and reusable components. Vanilla JavaScript handles the mobile navigation, footer year, reveal effects and sorting of dated speaking-session entries. Shared files avoid six different visual systems.</p><pre><code>&lt;link rel="stylesheet" href="../css/style.css"&gt;
+&lt;script src="../js/main.js" defer&gt;&lt;/script&gt;</code></pre><p>Pages in the <code>assignments/</code> folder use paths such as <code>../css/style.css</code> because they are one folder deeper than the homepage.</p></li>
+<li class="step"><h3>Add the personal portrait and visual assets</h3><p>The portrait used on the Home and About pages was supplied by the website owner. It is included as a transparent image and scaled with CSS; the person in the photograph is not reconstructed or retouched. The supporting SVGs are explanatory diagrams, not screenshots or proof of completed activity.</p></li>
+<li class="step"><h3>Check the local site</h3><p>Before publishing, open <code>index.html</code> in a browser and test the menu on all six pages. Check that the shared stylesheet and JavaScript load from both the root and the <code>assignments/</code> folder. Test the mobile menu, internal links, images and horizontal layout at narrow widths.</p></li>
+<li class="step"><h3>Publish through GitHub Pages</h3><p>After the repository contains the final site files, open <em>Settings → Pages</em>, choose <em>Deploy from a branch</em>, select <code>main</code> and <code>/(root)</code>, then save. The user-site address follows the form <code>https://uwacu01.github.io/</code>. This page describes the publishing procedure; the live address should only be treated as active after GitHub Pages confirms deployment.</p></li>
+</ol></section>
+<section class="block" id="group-review"><h2>Group review feedback and changes</h2><p>The assignment requires reviewing two teammates' websites, leaving each person one clear point, one confusing or missing step and one suggestion, then recording the changes made to this site. No teammate comments were included in the project files, so no feedback has been invented.</p><div class="table-wrap"><table><thead><tr><th>Review item</th><th>Record to complete after the review</th></tr></thead><tbody><tr><td>Teammate 1</td><td>Website reviewed; clear point; missing/confusing step; suggestion; change made on this site.</td></tr><tr><td>Teammate 2</td><td>Website reviewed; clear point; missing/confusing step; suggestion; change made on this site.</td></tr></tbody></table></div><p class="evidence-note">This is the only part of the website-development record that needs real teammate input before submission. Add the two reviews and the resulting changes after the group review takes place.</p></section>
+<section class="block" id="problems"><h2>Problems and how they were resolved</h2><p class="evidence-note">Record a website-development problem here only if you personally encountered it while planning, coding, testing or publishing the site. Describe what happened, what caused it, how you resolved it and what you learned. Add the exact error or a screenshot where useful.</p></section>
+<section class="block" id="learned"><h2>What I learned</h2><p>This project showed that a visual reference needs to be translated into a content system rather than copied literally. A commercial landing page may use features, pricing and testimonials, but a personal portfolio needs an introduction, selected work, practical documentation and authentic reflections. The design language can remain similar while the purpose stays different.</p><p>I also learned to treat generated code as a starting point that must be inspected. A site can look complete while its folder structure, paths or claims still need checking. The most useful review is both visual and technical: does the page communicate clearly, do all links work, do assets load from every folder, and can the code be maintained after the generator is no longer involved?</p></section>
+<section class="block" id="references">
+<h2>Files and references</h2>
+<ul class="ref-list">
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" rel="noopener" target="_blank">MDN: Learn web development ↗</a><span>HTML, CSS and JavaScript tutorials.</span></li>
+<li><a href="https://docs.github.com/en/pages" rel="noopener" target="_blank">GitHub Pages documentation ↗</a><span>Publishing a site from a repository.</span></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries" rel="noopener" target="_blank">MDN: Using media queries ↗</a><span>Responsive layouts.</span></li>
+</ul>
+<h3>Files involved</h3>
+<ul class="ref-list">
+<li><code>../css/style.css</code><span>The shared stylesheet for all six pages.</span></li>
+<li><code>../../js/main.js</code><span>Mobile menu, footer year and public speaking sorting.</span></li>
+<li><code>images/</code><span>Screenshots and photographs. Each must be under 300 kB before final publishing.</span></li>
+</ul>
+</section>
+<nav aria-label="Next and previous pages" class="pager">
+<a class="prev" href="../assignments/week01-editor.html"><small>← Previous</small><span>Code Editor</span></a>
+<a class="next" href="../public-speaking.html"><small>Next →</small><span>Public Speaking</span></a>
+</nav>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<p class="footer-name">Henri Divin TUYISHIME UWACU</p>
+<p style="color:var(--muted);margin:0">Personal portfolio with integrated coursework documentation.</p>
+</div>
+<div>
+<h2>Pages</h2>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../assignments/week01-git.html">Git &amp; GitHub</a></li>
+<li><a href="../assignments/week01-editor.html">Code Editor</a></li>
+<li><a href="../assignments/week02-website.html">Building This Website</a></li>
+<li><a href="../public-speaking.html">Public Speaking</a></li>
+</ul>
+</div>
+<div>
+<h2>GitHub</h2>
+<ul>
+<li><a href="https://github.com/uwacu01" rel="noopener" target="_blank">github.com/uwacu01 ↗</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year">2026</span> Henri Divin TUYISHIME UWACU</span>
+<span>Static HTML, CSS and JavaScript · AI-assisted development</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

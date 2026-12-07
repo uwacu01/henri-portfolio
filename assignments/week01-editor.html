@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Code Editor — Henri Divin TUYISHIME UWACU</title>
+<meta content="Documentation of the code editor assignment: installation, configuration, extensions, workspace and Source Control." name="description"/>
+<meta content="#000000" name="theme-color"/>
+<link href="../css/style.css" rel="stylesheet"/>
+<script defer="" src="../js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Henri Divin TUYISHIME UWACU — Home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">HD</span>
+<span>Henri Divin</span>
+</a>
+<nav aria-label="Main navigation" class="nav" id="site-nav">
+<ul class="nav-list">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../assignments/week01-git.html">Git &amp; GitHub</a></li>
+<li><a aria-current="page" href="../assignments/week01-editor.html">Code Editor</a></li>
+<li><a href="../assignments/week02-website.html" title="Building This Website">This Website</a></li>
+<li><a href="../public-speaking.html">Public Speaking</a></li>
+</ul>
+</nav>
+<div class="header-cta">
+<a class="btn btn-small" href="https://github.com/uwacu01" rel="noopener" target="_blank">GitHub ↗</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" type="button"><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-hero">
+<div class="container">
+<span class="eyebrow">Documentation · Week 01</span>
+<h1>Code Editor</h1>
+<p class="lead">Installing and configuring a code editor, adding extensions, opening a workspace and using Source Control.</p>
+</div>
+</section>
+<div class="container doc-layout">
+<aside aria-label="On this page" class="toc">
+<h2>On this page</h2>
+<ul>
+<li><a href="#assignment">The assignment</a></li>
+<li><a href="#what-i-did">Setup workflow</a></li>
+<li><a href="#problems">Problems and how I solved them</a></li>
+<li><a href="#learned">What I learned</a></li>
+<li><a href="#references">Files and references</a></li>
+</ul>
+</aside>
+<div>
+<section class="block" id="assignment"><h2>The assignment</h2><p>Install a code editor, open the website repository as a project folder, use the editor's integrated terminal for Git commands, add a live-preview extension and make at least one commit through the Source Control panel.</p><div class="note-panel"><strong>Editor workflow</strong><p>This guide uses Visual Studio Code (VS Code), which is suitable for editing the project's HTML, CSS and JavaScript files. Keep the instructions only if VS Code is the editor used for the actual submission.</p></div></section>
+<section class="block" id="what-i-did"><h2>Editor setup and workflow</h2><ol class="steps">
+<li class="step"><h3>Install Visual Studio Code</h3><p>Download the stable build from the official site, install it and launch the editor. The command below checks whether the <code>code</code> command is available in the terminal:</p><pre><code>code --version</code></pre><p>If the command is not recognised, VS Code can still be opened from the Start menu. The command-line launcher can be enabled through the installation options or the editor's command palette, depending on the operating system.</p></li>
+<li class="step"><h3>Open the project as a folder</h3><p>Choose <em>File → Open Folder</em> and select the portfolio's root folder — the folder containing <code>index.html</code>, <code>about.html</code>, <code>css/</code>, <code>js/</code> and <code>images/</code>. Opening the whole folder keeps relative paths and the file tree easy to understand.</p><p>The Explorer should show this structure:</p><pre><code>portfolio/
+├── index.html
+├── about.html
+├── public-speaking.html
+├── assignments/
+│   ├── week01-git.html
+│   ├── week01-editor.html
+│   └── week02-website.html
+├── css/style.css
+├── js/main.js
+└── images/</code></pre><figure class="shot"><div class="shot-frame"><div class="shot-bar"><i></i><i></i><i></i><span>Workspace map</span></div><img alt="Illustration of an editor workspace with an Explorer, code pane and preview" height="650" loading="lazy" src="../images/editor-workflow-illustration.svg" width="1200"/></div><figcaption><strong>Editor workflow.</strong> Concept illustration; add a real screenshot of the VS Code workspace for assessment evidence.</figcaption></figure></li>
+<li class="step"><h3>Set useful editor preferences</h3><p>Open <em>File → Preferences → Settings</em> and consider these settings for HTML and CSS work:</p><pre><code>{
+  "files.autoSave": "afterDelay",
+  "editor.wordWrap": "on",
+  "editor.formatOnSave": true
+}</code></pre><p>Auto Save reduces the chance of losing a recent edit, Word Wrap keeps long lines visible, and Format on Save keeps code indentation consistent when a formatter is available. These are suggested project settings; the final record should reflect the settings actually selected on the working computer.</p></li>
+<li class="step"><h3>Add useful extensions</h3><p>Open the Extensions panel with <code>Ctrl+Shift+X</code>, search for an extension and select Install. Two useful choices for a small static website are:</p><div class="table-wrap"><table><thead><tr><th>Extension</th><th>Purpose</th><th>When to use it</th></tr></thead><tbody><tr><td><strong>Live Server</strong></td><td>Serves the local website and refreshes the browser when files are saved.</td><td>Useful for checking the visual result while editing.</td></tr><tr><td><strong>Prettier – Code formatter</strong></td><td>Formats HTML, CSS and JavaScript consistently.</td><td>Useful when source indentation becomes uneven.</td></tr></tbody></table></div><p>These are recommendations for the project; list them as installed extensions only if they appear in the editor's Extensions panel.</p></li>
+<li class="step"><h3>Preview the website</h3><p>With the project root open, right-click <code>index.html</code> and choose <em>Open with Live Server</em>. Check the homepage and follow the menu through all six pages. If the extension is not installed, open the HTML file directly in a browser for a basic local preview.</p></li>
+<li class="step"><h3>Use the integrated terminal and Source Control</h3><p>Open the terminal with <em>Terminal → New Terminal</em>. It starts in the project folder, allowing Git commands to run without navigating to another location. Open Source Control with <code>Ctrl+Shift+G</code>, review changed files, stage the files to include, enter a clear commit message and choose Commit. Use Sync Changes or Push to send the commit to GitHub.</p><p>The Source Control panel is a visual interface to the same Git workflow: review, stage, commit and push. The assignment specifically asks for at least one commit made from this panel.</p></li>
+</ol></section>
+<section class="block" id="evidence"><h2>Evidence for this task</h2><p>Use real captures from the editor you worked in. The diagrams above explain the interface; they do not prove that a specific installation or extension was completed.</p><div class="shot-grid"><figure class="shot"><div class="shot-frame"><img src="../images/editor-folder.svg" width="1200" height="750" alt="Evidence capture guide for the VS Code Explorer" loading="lazy"></div><figcaption><strong>Project folder.</strong> Capture the actual folder tree.</figcaption></figure><figure class="shot"><div class="shot-frame"><img src="../images/editor-workspace.svg" width="1200" height="750" alt="Evidence capture guide for the VS Code workspace" loading="lazy"></div><figcaption><strong>Workspace.</strong> Capture the complete editor window.</figcaption></figure><figure class="shot"><div class="shot-frame"><img src="../images/editor-code.svg" width="1200" height="750" alt="Evidence capture guide for code in the editor" loading="lazy"></div><figcaption><strong>Source Control or code.</strong> Capture the actual commit panel or code view.</figcaption></figure></div></section><section class="block" id="problems"><h2>Problems and troubleshooting</h2><p>The supplied project files do not include a verified VS Code error or installation log. Rather than claim that a problem occurred, this section records two useful checks for the workflow:</p><div class="problem"><dl><dt>Preview opens the wrong folder or cannot find an asset</dt><dd>Cause: the preview server may have been started from a nested folder rather than the portfolio root. Fix: use <em>File → Open Folder</em> to open the root containing <code>index.html</code>, then start Live Server from that file. Check relative paths on pages inside <code>assignments/</code>; they should point back to the root with <code>../</code>.</dd><dt>Source Control does not show the project changes</dt><dd>Cause: the editor may have opened an individual file instead of the Git repository folder, or the folder may not yet be a Git repository. Fix: open the repository root, then verify the terminal with <code>git status</code>. If necessary, check that the correct repository was cloned.</dd></dl></div><p class="evidence-note">Only describe one of these as a personal problem if it actually happened. Add the exact error message and the fix you used.</p></section>
+<section class="block" id="learned"><h2>What this workflow teaches</h2><p>A code editor is more than a place to type. The Explorer makes the project structure visible, the editor helps work with syntax and formatting, the integrated terminal gives access to Git, and Source Control presents version-control actions in a visual way. Keeping the whole project folder open is important because the pages depend on shared styles, scripts and image paths.</p><p>Live preview also shortens the feedback loop: make a change, save it, inspect the browser and correct what does not work. The combination of small edits and frequent checks is more reliable than writing every page before testing anything.</p></section>
+<section class="block" id="references">
+<h2>Files and references</h2>
+<ul class="ref-list">
+<li><a href="https://code.visualstudio.com/docs" rel="noopener" target="_blank">VS Code documentation ↗</a><span>Official guides for settings, extensions and Source Control.</span></li>
+<li><a href="https://code.visualstudio.com/docs/sourcecontrol/overview" rel="noopener" target="_blank">Source Control in VS Code ↗</a><span>Staging, committing and syncing.</span></li>
+<li><a href="https://code.visualstudio.com/docs/editor/extension-marketplace" rel="noopener" target="_blank">Extension Marketplace ↗</a><span>How to find and install extensions.</span></li>
+</ul>
+<h3>Files involved</h3>
+<ul class="ref-list">
+<li><code>settings.json</code><span>The editor settings file, opened from the Settings screen.</span></li>
+</ul>
+</section>
+<nav aria-label="Next and previous pages" class="pager">
+<a class="prev" href="../assignments/week01-git.html"><small>← Previous</small><span>Git &amp; GitHub</span></a>
+<a class="next" href="../assignments/week02-website.html"><small>Next →</small><span>Building This Website</span></a>
+</nav>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<p class="footer-name">Henri Divin TUYISHIME UWACU</p>
+<p style="color:var(--muted);margin:0">Personal portfolio with integrated coursework documentation.</p>
+</div>
+<div>
+<h2>Pages</h2>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../assignments/week01-git.html">Git &amp; GitHub</a></li>
+<li><a href="../assignments/week01-editor.html">Code Editor</a></li>
+<li><a href="../assignments/week02-website.html">Building This Website</a></li>
+<li><a href="../public-speaking.html">Public Speaking</a></li>
+</ul>
+</div>
+<div>
+<h2>GitHub</h2>
+<ul>
+<li><a href="https://github.com/uwacu01" rel="noopener" target="_blank">github.com/uwacu01 ↗</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year">2026</span> Henri Divin TUYISHIME UWACU</span>
+<span>Static HTML, CSS and JavaScript · AI-assisted development</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

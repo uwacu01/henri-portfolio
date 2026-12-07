@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs><radialGradient id="g" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#1c1e2b"/><stop offset="1" stop-color="#08080a"/></radialGradient></defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect x="28" y="28" width="744" height="944" rx="18" fill="none" stroke="#a9b8ff" stroke-opacity=".4" stroke-width="2" stroke-dasharray="10 10"/>
+  <text x="50%" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="4" fill="#a9b8ff">PLACEHOLDER</text>
+  <text x="50%" y="514" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="600" fill="#f4f4f5">Portrait</text>
+  <text x="50%" y="556" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#8a8b94">Replace with a portrait photograph</text>
+</svg>

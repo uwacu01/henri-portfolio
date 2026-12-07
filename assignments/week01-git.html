@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Git &amp; GitHub — Henri Divin TUYISHIME UWACU</title>
+<meta content="Documentation of the Git and GitHub assignment: setup, commands, SSH, repository creation, commits and push." name="description"/>
+<meta content="#000000" name="theme-color"/>
+<link href="../css/style.css" rel="stylesheet"/>
+<script defer="" src="../js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Henri Divin TUYISHIME UWACU — Home" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">HD</span>
+<span>Henri Divin</span>
+</a>
+<nav aria-label="Main navigation" class="nav" id="site-nav">
+<ul class="nav-list">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a aria-current="page" href="../assignments/week01-git.html">Git &amp; GitHub</a></li>
+<li><a href="../assignments/week01-editor.html">Code Editor</a></li>
+<li><a href="../assignments/week02-website.html" title="Building This Website">This Website</a></li>
+<li><a href="../public-speaking.html">Public Speaking</a></li>
+</ul>
+</nav>
+<div class="header-cta">
+<a class="btn btn-small" href="https://github.com/uwacu01" rel="noopener" target="_blank">GitHub ↗</a>
+<button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" type="button"><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-hero">
+<div class="container">
+<span class="eyebrow">Documentation · Week 01</span>
+<h1>Git &amp; GitHub</h1>
+<p class="lead">Setting up Git and GitHub, connecting with SSH, creating a repository and publishing work with commits and push.</p>
+</div>
+</section>
+<div class="container doc-layout">
+<aside aria-label="On this page" class="toc">
+<h2>On this page</h2>
+<ul>
+<li><a href="#assignment">The assignment</a></li>
+<li><a href="#what-i-did">Setup workflow</a></li>
+<li><a href="#commands">Command reference</a></li>
+<li><a href="#problems">Problems and how I solved them</a></li>
+<li><a href="#learned">What I learned</a></li>
+<li><a href="#references">Files and references</a></li>
+</ul>
+</aside>
+<div>
+<section class="block" id="assignment"><h2>The assignment</h2><p>Set up Git, connect it to a GitHub account using SSH, create a public repository, clone it locally, then record and push changes. The page should let another learner repeat the process and understand each command.</p><div class="note-panel"><strong>Project identity</strong><p>GitHub profile: <a href="https://github.com/uwacu01" rel="noopener" target="_blank">github.com/uwacu01</a>. For a GitHub Pages user site, the repository naming pattern is <code>username.github.io</code>; for this account the intended name is <code>uwacu01.github.io</code>.</p></div></section>
+<section class="block" id="what-i-did"><h2>Setup workflow</h2><p>The following is the repeatable setup sequence for this portfolio. Commands are shown as examples to run in the terminal; the email value must be replaced locally with the email associated with the GitHub account. Do not publish a private email or private SSH key in the website.</p><ol class="steps">
+<li class="step"><h3>Install Git and verify the installation</h3><p>Download Git from the official Git website, complete the installer and open Git Bash or a terminal. Confirm that Git is available:</p><pre><code>git --version</code></pre><p>The command prints the installed Git version. If the terminal says the command is not recognised, close and reopen the terminal after installation and check that Git was added to the system PATH.</p></li>
+<li class="step"><h3>Set the commit identity</h3><p>Git records an author name and email on each commit. Set the name and the email that should appear in the repository history:</p><pre><code>git config --global user.name "Henri Divin TUYISHIME UWACU"
+git config --global user.email "YOUR_GITHUB_EMAIL"
+git config --global init.defaultBranch main
+git config --list</code></pre><p>Replace <code>YOUR_GITHUB_EMAIL</code> with the email used for GitHub before running the command. <code>git config --list</code> displays the saved settings so they can be checked.</p></li>
+<li class="step"><h3>Prepare SSH authentication</h3><p>SSH uses a key pair: the public key is added to GitHub, while the private key stays on the computer. In Git Bash, generate an Ed25519 key pair. Use the same GitHub-associated email as the key comment:</p><pre><code>ssh-keygen -t ed25519 -C "YOUR_GITHUB_EMAIL"
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub</code></pre><p>Copy the output of the <code>.pub</code> file. On GitHub, open <em>Settings → SSH and GPG keys → New SSH key</em>, give the key a recognisable title and paste the public key. Never paste, upload or share <code>id_ed25519</code> without the <code>.pub</code> extension.</p><p>Test the connection:</p><pre><code>ssh -T git@github.com</code></pre><p>GitHub should respond with a greeting that identifies the account. The first connection may ask you to confirm GitHub's host fingerprint; only accept it after checking GitHub's published SSH key fingerprints.</p><figure class="shot"><div class="shot-frame"><div class="shot-bar"><i></i><i></i><i></i><span>SSH workflow</span></div><img alt="Diagram showing the Git workflow from working tree to GitHub" height="650" loading="lazy" src="../images/git-workflow.svg" width="1200"/></div><figcaption><strong>Git workflow.</strong> Concept diagram; replace with a real terminal screenshot for assessment evidence.</figcaption></figure></li>
+<li class="step"><h3>Create the GitHub Pages repository</h3><p>On GitHub, create a <strong>public</strong> repository named <code>uwacu01.github.io</code>. This follows the user-site naming pattern in the assignment brief. If the repository already exists, use that repository rather than creating a duplicate.</p><pre><code>git clone git@github.com:uwacu01/uwacu01.github.io.git
+cd uwacu01.github.io</code></pre><p>Cloning creates a local copy and changes the terminal into the project folder. If the repository was created with a README, the clone brings that file down as well.</p><figure class="shot"><div class="shot-frame"><div class="shot-bar"><i></i><i></i><i></i><span>Repository structure</span></div><img alt="Diagram showing the six linked pages in the portfolio website" height="650" loading="lazy" src="../images/website-structure.svg" width="1200"/></div><figcaption><strong>Project structure.</strong> Diagram of the six-page site; add a genuine repository screenshot as evidence.</figcaption></figure></li>
+<li class="step"><h3>Track, stage and commit files</h3><p>After placing the website files in the repository, inspect the changes, stage them and create a commit:</p><pre><code>git status
+git add .
+git status
+git commit -m "Build personal portfolio website"</code></pre><p><code>git status</code> shows what has changed; <code>git add .</code> stages the current changes; <code>git commit</code> records the staged snapshot locally. A commit does not upload anything to GitHub.</p></li>
+<li class="step"><h3>Push changes and inspect the history</h3><p>Send the local commit to the GitHub repository and review the short commit history:</p><pre><code>git push -u origin main
+git log --oneline
+git remote -v</code></pre><p>The <code>-u</code> option links the local branch to the remote branch for future pushes. After the first successful push, later updates can normally use <code>git push</code>.</p></li>
+</ol></section>
+<section class="block" id="evidence"><h2>Evidence for this task</h2><p>The diagrams explain the process, but the assessment asks for real screenshots. Capture these from your own GitHub account and terminal after completing the steps:</p><div class="shot-grid"><figure class="shot"><div class="shot-frame"><img src="../images/git-terminal.svg" width="1200" height="750" alt="Evidence capture guide for Git terminal and SSH verification" loading="lazy"></div><figcaption><strong>Terminal and SSH test.</strong> Real terminal capture required.</figcaption></figure><figure class="shot"><div class="shot-frame"><img src="../images/git-github-repo.svg" width="1200" height="750" alt="Evidence capture guide for the public GitHub repository" loading="lazy"></div><figcaption><strong>Repository page.</strong> Real GitHub repository capture required.</figcaption></figure><figure class="shot"><div class="shot-frame"><img src="../images/git-commit-history.svg" width="1200" height="750" alt="Evidence capture guide for Git commit history" loading="lazy"></div><figcaption><strong>Commit history.</strong> Real <code>git log --oneline</code> or GitHub commit view required.</figcaption></figure></div></section><section class="block" id="commands">
+<h2>Command reference</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Command</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><code>git config</code></td><td>Sets my name, email and defaults.</td></tr>
+<tr><td><code>git clone</code></td><td>Copies a GitHub repository to my computer.</td></tr>
+<tr><td><code>git status</code></td><td>Shows which files changed.</td></tr>
+<tr><td><code>git add</code></td><td>Stages changes for the next commit.</td></tr>
+<tr><td><code>git commit -m</code></td><td>Saves a snapshot with a message.</td></tr>
+<tr><td><code>git push</code></td><td>Uploads commits to GitHub.</td></tr>
+<tr><td><code>git pull</code></td><td>Downloads new commits from GitHub.</td></tr>
+<tr><td><code>git log --oneline</code></td><td>Lists the commit history in short form.</td></tr>
+</tbody></table></div>
+</section>
+<section class="block" id="problems"><h2>Problems and troubleshooting</h2><p>No personal Git error message or failed command was included with the project files, so this section does not invent an incident. These are the checks to use if a problem appears during setup:</p><div class="problem"><dl><dt>SSH authentication is denied</dt><dd>Check that the public key from <code>id_ed25519.pub</code> was added to the correct GitHub account, that the SSH agent has the private key loaded, and that the remote URL uses the SSH format. Retest with <code>ssh -T git@github.com</code>.</dd><dt>Git reports “Author identity unknown”</dt><dd>Set <code>user.name</code> and <code>user.email</code> with <code>git config --global</code>, then retry the commit.</dd><dt>Push is rejected</dt><dd>Run <code>git status</code> and <code>git pull --rebase origin main</code> to incorporate remote changes, resolve any conflicts, then push again.</dd></dl></div><p class="evidence-note">For the final personal record, include the exact error text and the fix only if one of these or another issue actually occurred during your setup.</p></section>
+<section class="block" id="learned"><h2>What this process teaches</h2><p>The important distinction is between the working files, the staged changes, the local commit and the remote repository. Git tracks the history on the computer; GitHub stores a remote copy that can be shared and published. Staging chooses what goes into the next snapshot, committing records that snapshot, and pushing transfers commits to GitHub.</p><p>SSH is a separate part of the workflow: it provides a secure way for the computer to authenticate to GitHub. The public key can be added to the account, but the private key must remain private. Understanding these separate roles makes the workflow easier to troubleshoot instead of treating Git as a single upload command.</p></section>
+<section class="block" id="references">
+<h2>Files and references</h2>
+<ul class="ref-list">
+<li><a href="https://git-scm.com/doc" rel="noopener" target="_blank">Git documentation ↗</a><span>Official reference for every command.</span></li>
+<li><a href="https://git-scm.com/book" rel="noopener" target="_blank">Pro Git book ↗</a><span>Free book by the Git project.</span></li>
+<li><a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh" rel="noopener" target="_blank">GitHub Docs: Connecting with SSH ↗</a><span>Steps for creating and adding an SSH key.</span></li>
+<li><a href="https://github.com/uwacu01" rel="noopener" target="_blank">My GitHub profile ↗</a><span>github.com/uwacu01</span></li>
+</ul>
+<h3>Files involved</h3>
+<ul class="ref-list">
+<li><code>~/.gitconfig</code><span>Stores the name and email set with git config.</span></li>
+<li><code>~/.ssh/id_ed25519.pub</code><span>The public key that is added to GitHub. The private key is never shared.</span></li>
+</ul>
+</section>
+<nav aria-label="Next and previous pages" class="pager">
+<a class="prev" href="../index.html"><small>← Previous</small><span>Home</span></a>
+<a class="next" href="../assignments/week01-editor.html"><small>Next →</small><span>Code Editor</span></a>
+</nav>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<p class="footer-name">Henri Divin TUYISHIME UWACU</p>
+<p style="color:var(--muted);margin:0">Personal portfolio with integrated coursework documentation.</p>
+</div>
+<div>
+<h2>Pages</h2>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../assignments/week01-git.html">Git &amp; GitHub</a></li>
+<li><a href="../assignments/week01-editor.html">Code Editor</a></li>
+<li><a href="../assignments/week02-website.html">Building This Website</a></li>
+<li><a href="../public-speaking.html">Public Speaking</a></li>
+</ul>
+</div>
+<div>
+<h2>GitHub</h2>
+<ul>
+<li><a href="https://github.com/uwacu01" rel="noopener" target="_blank">github.com/uwacu01 ↗</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year">2026</span> Henri Divin TUYISHIME UWACU</span>
+<span>Static HTML, CSS and JavaScript · AI-assisted development</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
