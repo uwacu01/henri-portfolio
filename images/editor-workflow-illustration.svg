@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a1c27"/><stop offset="1" stop-color="#08090b"/></linearGradient></defs><rect width="1200" height="650" rx="26" fill="url(#bg)"/><text x="65" y="80" fill="#aeb7d8" font-family="Arial" font-size="22" letter-spacing="5">EDITOR / WORKSPACE</text><rect x="65" y="125" width="1070" height="430" rx="18" fill="#101319" stroke="#42495c" stroke-width="2"/><rect x="65" y="125" width="1070" height="48" rx="18" fill="#202430"/><circle cx="95" cy="149" r="7" fill="#b6c2ef"/><circle cx="120" cy="149" r="7" fill="#6f7890"/><circle cx="145" cy="149" r="7" fill="#6f7890"/><rect x="65" y="173" width="250" height="382" fill="#151923"/><text x="95" y="215" fill="#aeb7d8" font-family="Arial" font-size="19">EXPLORER</text><g font-family="monospace" font-size="20" fill="#c4c8d4"><text x="95" y="265">▾ portfolio/</text><text x="122" y="310">index.html</text><text x="122" y="352">about.html</text><text x="122" y="394">css/</text><text x="145" y="435">style.css</text><text x="122" y="478">js/</text><text x="145" y="519">main.js</text></g><g font-family="monospace" font-size="22"><text x="365" y="235" fill="#8fb0ff">&lt;main&gt;</text><text x="400" y="285" fill="#d8dbea">  &lt;section class="hero"&gt;</text><text x="435" y="335" fill="#a7c5ff">    &lt;h1&gt;Portfolio&lt;/h1&gt;</text><text x="400" y="385" fill="#d8dbea">  &lt;/section&gt;</text><text x="365" y="435" fill="#8fb0ff">&lt;/main&gt;</text></g><rect x="860" y="195" width="235" height="315" rx="12" fill="#1e2431" stroke="#52618b"/><text x="885" y="235" fill="#aebcff" font-family="Arial" font-size="18">LIVE PREVIEW</text><rect x="885" y="260" width="185" height="95" rx="6" fill="#0b0d12"/><rect x="900" y="278" width="90" height="9" rx="4" fill="#e5e8f2"/><rect x="900" y="298" width="145" height="6" rx="3" fill="#777f95"/><rect x="900" y="312" width="125" height="6" rx="3" fill="#777f95"/><rect x="885" y="375" width="185" height="105" rx="6" fill="#151a25"/><text x="900" y="420" fill="#e6e9f3" font-family="Arial" font-size="19">CSS layout</text><text x="65" y="610" fill="#969dad" font-family="Arial" font-size="18">Concept illustration · actual editor screenshots belong in the evidence sections</text></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1200 650" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <path d="M1174,0C1188.35,0 1200,11.65 1200,26L1200,624C1200,638.35 1188.35,650 1174,650L26,650C11.65,650 0,638.35 0,624L0,26C0,11.65 11.65,0 26,0L1174,0Z" style="fill:url(#_Linear1);"/>
+    <g transform="matrix(1,0,0,1,65,80)">
+        <text x="0px" y="0px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:22px;fill:rgb(174,183,216);">E<tspan x="15.774px 32.762px 39.974px 54.115px 72.327px 89.315px 96.527px 103.739px 110.952px 132.816px 151.029px 168.016px 183.79px 199.564px 213.705px 229.479px 246.467px " y="0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px 0px ">DITOR / WORKSPACE</tspan></text>
+    </g>
+    <path d="M1117,125C1126.934,125 1135,133.066 1135,143L1135,537C1135,546.934 1126.934,555 1117,555L83,555C73.066,555 65,546.934 65,537L65,143C65,133.066 73.066,125 83,125L1117,125Z" style="fill:rgb(16,19,25);stroke:rgb(66,73,92);stroke-width:2px;"/>
+    <path d="M1117,125C1126.934,125 1135,133.066 1135,143L1135,155C1135,164.934 1126.934,173 1117,173L83,173C73.066,173 65,164.934 65,155L65,143C65,133.066 73.066,125 83,125L1117,125Z" style="fill:rgb(32,36,48);"/>
+    <circle cx="95" cy="149" r="7" style="fill:rgb(182,194,239);"/>
+    <circle cx="120" cy="149" r="7" style="fill:rgb(111,120,144);"/>
+    <circle cx="145" cy="149" r="7" style="fill:rgb(111,120,144);"/>
+    <rect x="65" y="173" width="250" height="382" style="fill:rgb(21,25,35);"/>
+    <g transform="matrix(1,0,0,1,95,215)">
+        <text x="0px" y="0px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:19px;fill:rgb(174,183,216);">EXPLORER</text>
+    </g>
+    <g>
+        <g transform="matrix(1,0,0,1,95,265)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">▾ portfolio/</text>
+        </g>
+        <g transform="matrix(1,0,0,1,122,310)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">index.html</text>
+        </g>
+        <g transform="matrix(1,0,0,1,122,352)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">about.html</text>
+        </g>
+        <g transform="matrix(1,0,0,1,122,394)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">css/</text>
+        </g>
+        <g transform="matrix(1,0,0,1,145,435)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">style.css</text>
+        </g>
+        <g transform="matrix(1,0,0,1,122,478)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">js/</text>
+        </g>
+        <g transform="matrix(1,0,0,1,145,519)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:20px;fill:rgb(196,200,212);">main.js</text>
+        </g>
+    </g>
+    <g>
+        <g transform="matrix(1,0,0,1,365,235)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:22px;fill:rgb(143,176,255);">&lt;main&gt;</text>
+        </g>
+        <g transform="matrix(1,0,0,1,400,285)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:22px;fill:rgb(216,219,234);">&lt;section class=&quot;hero&quot;&gt;</text>
+        </g>
+        <g transform="matrix(1,0,0,1,435,335)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:22px;fill:rgb(167,197,255);">&lt;h1&gt;Portfolio&lt;/h1&gt;</text>
+        </g>
+        <g transform="matrix(1,0,0,1,400,385)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:22px;fill:rgb(216,219,234);">&lt;/section&gt;</text>
+        </g>
+        <g transform="matrix(1,0,0,1,365,435)">
+            <text x="0px" y="0px" style="font-family:'Consolas', monospace;font-size:22px;fill:rgb(143,176,255);">&lt;/main&gt;</text>
+        </g>
+    </g>
+    <path d="M1083,195C1089.623,195 1095,200.377 1095,207L1095,498C1095,504.623 1089.623,510 1083,510L872,510C865.377,510 860,504.623 860,498L860,207C860,200.377 865.377,195 872,195L1083,195Z" style="fill:rgb(30,36,49);stroke:rgb(82,97,139);stroke-width:1px;"/>
+    <g transform="matrix(1,0,0,1,885,235)">
+        <text x="0px" y="0px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:18px;fill:rgb(174,188,255);">LIVE PREVIEW</text>
+    </g>
+    <path d="M1064,260C1067.311,260 1070,262.689 1070,266L1070,349C1070,352.311 1067.311,355 1064,355L891,355C887.689,355 885,352.311 885,349L885,266C885,262.689 887.689,260 891,260L1064,260Z" style="fill:rgb(11,13,18);"/>
+    <path d="M986,278C988.208,278 990,279.792 990,282L990,283C990,285.208 988.208,287 986,287L904,287C901.792,287 900,285.208 900,283L900,282C900,279.792 901.792,278 904,278L986,278Z" style="fill:rgb(229,232,242);"/>
+    <path d="M1042,298C1043.656,298 1045,299.344 1045,301C1045,302.656 1043.656,304 1042,304L903,304C901.344,304 900,302.656 900,301C900,299.344 901.344,298 903,298L1042,298Z" style="fill:rgb(119,127,149);"/>
+    <path d="M1022,312C1023.656,312 1025,313.344 1025,315C1025,316.656 1023.656,318 1022,318L903,318C901.344,318 900,316.656 900,315C900,313.344 901.344,312 903,312L1022,312Z" style="fill:rgb(119,127,149);"/>
+    <path d="M1064,375C1067.311,375 1070,377.689 1070,381L1070,474C1070,477.311 1067.311,480 1064,480L891,480C887.689,480 885,477.311 885,474L885,381C885,377.689 887.689,375 891,375L1064,375Z" style="fill:rgb(21,26,37);"/>
+    <g transform="matrix(1,0,0,1,900,420)">
+        <text x="0px" y="0px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:19px;fill:rgb(230,233,243);">CSS layout</text>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1200,650,-650,1200,0,0)"><stop offset="0" style="stop-color:rgb(26,28,39);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(8,9,11);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
