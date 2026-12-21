@@ -40,4 +40,5 @@ The written explanations and process diagrams are included. The evidence panels 
 
 No Toastmasters attendance, teammate feedback, Git error message, screenshot evidence or achievement has been invented. The code-editor page gives a VS Code workflow and recommended extensions; confirm the editor and extensions actually used before submitting.
 
-All images must be under 300 kB before final publishing, as required by the assignment brief. The supplied portrait is stored as a compact transparent WebP and is not retouched.
+All images must be under 300 kB before final publishing, as required by the assignment brief. The 
+supplied portrait is stored as a compact transparent WebP and is not retouched.
